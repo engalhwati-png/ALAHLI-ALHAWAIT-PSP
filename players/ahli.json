@@ -1,0 +1,18 @@
+{
+  "team": "الأهلي الحواويت",
+  "formation": "4-3-3",
+  "players": [
+    {"name":"جعفر جهاد","position":"GK","number":1},
+    {"name":"حمزة عبد الناصر","position":"GK","number":12,"substitute":true},
+    {"name":"عثمان عبد الناصر","position":"RB","number":2},
+    {"name":"كمال إدريس","position":"CB","number":4},
+    {"name":"خالد عبد الناصر","position":"CB","number":5},
+    {"name":"كمال عبد الناصر","position":"LB","number":3},
+    {"name":"فضل الصديق","position":"CDM","number":6},
+    {"name":"عبد الماجد الحسن","position":"CM","number":8},
+    {"name":"محمد فضل","position":"CM","number":10},
+    {"name":"خاطر عثمان","position":"ST","number":9},
+    {"name":"مجتبى سيف الدين","position":"RW","number":7},
+    {"name":"بكري عبد المنطلب","position":"LW","number":11}
+  ]
+}
